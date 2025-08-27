@@ -1,0 +1,1 @@
+A well built Interactive Power Bi dashboard is also provided along with the jupyter notebook both are made on the same dataset. Dashboard can be considered for visulaization for the non-tech people as it is hard for them to inderstand the python (jupyter notebook) concepts.
